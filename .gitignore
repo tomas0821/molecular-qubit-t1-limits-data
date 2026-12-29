@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+input/T1/*.csv
+input/lohaus/*.csv
+input/exponents.csv
+figures/fig*

@@ -1,0 +1,12 @@
+CrNTPP_Eaton2025_TiOTPP_0p05pct_F1 from 40 K harmonic 0.155 0.202 0.262 | every allowance 0.223 0.284 0.563
+CrNTPP_Eaton2025_TiOTPP_0p05pct_F1 without the 40 K point harmonic 0.317 0.403 0.520 | every allowance 0.346 0.446 0.830
+CrNTPP_Eaton2025_TiOTPP_0p05pct_F1 from 60 K harmonic 0.637 0.750 0.875 | every allowance 0.690 0.846 1.000
+CuPc_Follmer2020_X_0p1pct_329mT from 40 K harmonic 0.124 0.141 0.159 | every allowance 0.381 0.432 0.516
+CuPc_Follmer2020_X_0p1pct_329mT without the 40 K point harmonic 0.309 0.380 0.463 | every allowance 0.592 0.721 0.957
+CuPc_Follmer2020_X_0p1pct_329mT from 60 K harmonic 0.309 0.380 0.463 | every allowance 0.592 0.721 0.957
+VOTPP_Eaton2025_TiOTPP_0p05pct_F2 from 40 K harmonic 0.171 0.200 0.227 | every allowance 0.419 0.479 0.629
+VOTPP_Eaton2025_TiOTPP_0p05pct_F2 without the 40 K point harmonic 0.309 0.362 0.430 | every allowance 0.549 0.623 0.918
+VOTPP_Eaton2025_TiOTPP_0p05pct_F2 from 60 K harmonic 0.483 0.577 0.688 | every allowance 0.660 0.793 1.000
+CuTPP_Kazm2024_perp from 40 K harmonic 0.130 0.153 0.177 | every allowance 0.440 0.514 0.598
+CuTPP_Kazm2024_perp without the 40 K point harmonic 0.237 0.292 0.342 | every allowance 0.664 0.803 0.936
+CuTPP_Kazm2024_perp from 60 K harmonic 0.456 0.547 0.633 | every allowance 1.000 1.000 1.000

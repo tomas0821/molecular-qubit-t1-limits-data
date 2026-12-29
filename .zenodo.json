@@ -1,0 +1,24 @@
+{
+  "title": "Limits on low-energy phonons in the spin relaxation of molecular qubits: derived numbers and analysis code",
+  "description": "Derived numbers and analysis code for a study of how much of the spin-lattice relaxation of molecular qubits low-energy phonons can carry, from the temperature dependence of T1 alone. The deposit holds the share limits and energy floors for 31 published series of 19 spin-1/2 molecules, the list of all 131 series considered with the reason for each exclusion, the scripts and their output. The published T1 tables are cited, not redistributed.",
+  "creators": [
+    {
+      "name": "Rojas, Tomas",
+      "affiliation": "Centro de Investigación en Ciencia e Ingeniería de Materiales (CICIMA) and Sede de Occidente, Universidad de Costa Rica",
+      "orcid": "0000-0001-5745-4255"
+    }
+  ],
+  "license": "MIT",
+  "upload_type": "dataset",
+  "access_right": "open",
+  "version": "1.0.0",
+  "keywords": [
+    "spin-lattice relaxation",
+    "molecular qubits",
+    "phonons",
+    "spin-phonon coupling",
+    "metalloporphyrins",
+    "inequality constraints"
+  ],
+  "notes": "Code under the MIT licence; derived numbers under CC BY 4.0. The published T1 tables stay under the terms of their publishers and are not included."
+}

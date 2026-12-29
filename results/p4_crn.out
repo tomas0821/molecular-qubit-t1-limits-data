@@ -1,0 +1,40 @@
+CrN(TPP) F1, as published 0.16/0.22
+  9.700 GHz, 18 G, axial rate x0.0, weight fixed: in-plane/published 1.093 to 1.093, caps in-plane 0.16/0.22
+  9.700 GHz, 18 G, axial rate x0.5, weight fixed: in-plane/published 1.085 to 1.091, caps in-plane 0.15/0.22
+  9.700 GHz, 18 G, axial rate x1.0, weight fixed: in-plane/published 1.078 to 1.089, caps in-plane 0.15/0.22
+  9.700 GHz, 18 G, axial rate x1.0, weight axis x2 up: in-plane/published 1.078 to 1.095, caps in-plane 0.15/0.22
+  9.700 GHz, 18 G, axial rate x1.0, weight axis x2 down: in-plane/published 1.078 to 1.086, caps in-plane 0.15/0.22
+  9.700 GHz, 25 G, axial rate x0.0, weight fixed: in-plane/published 1.158 to 1.158, caps in-plane 0.16/0.22
+  9.700 GHz, 25 G, axial rate x0.5, weight fixed: in-plane/published 1.145 to 1.155, caps in-plane 0.15/0.22
+  9.700 GHz, 25 G, axial rate x1.0, weight fixed: in-plane/published 1.132 to 1.152, caps in-plane 0.15/0.22
+  9.700 GHz, 25 G, axial rate x1.0, weight axis x2 up: in-plane/published 1.132 to 1.167, caps in-plane 0.15/0.22
+  9.700 GHz, 25 G, axial rate x1.0, weight axis x2 down: in-plane/published 1.132 to 1.146, caps in-plane 0.15/0.21
+  9.700 GHz, 40 G, axial rate x0.0, weight fixed: in-plane/published 1.274 to 1.274, caps in-plane 0.16/0.22
+  9.700 GHz, 40 G, axial rate x0.5, weight fixed: in-plane/published 1.250 to 1.268, caps in-plane 0.15/0.22
+  9.700 GHz, 40 G, axial rate x1.0, weight fixed: in-plane/published 1.227 to 1.263, caps in-plane 0.15/0.21
+  9.700 GHz, 40 G, axial rate x1.0, weight axis x2 up: in-plane/published 1.227 to 1.309, caps in-plane 0.15/0.23
+  9.700 GHz, 40 G, axial rate x1.0, weight axis x2 down: in-plane/published 1.221 to 1.249, caps in-plane 0.15/0.20
+  9.863 GHz, 18 G, axial rate x0.0, weight fixed: in-plane/published 1.106 to 1.106, caps in-plane 0.16/0.22
+  9.863 GHz, 18 G, axial rate x0.5, weight fixed: in-plane/published 1.098 to 1.104, caps in-plane 0.15/0.22
+  9.863 GHz, 18 G, axial rate x1.0, weight fixed: in-plane/published 1.089 to 1.102, caps in-plane 0.15/0.22
+  9.863 GHz, 18 G, axial rate x1.0, weight axis x2 up: in-plane/published 1.089 to 1.109, caps in-plane 0.15/0.22
+  9.863 GHz, 18 G, axial rate x1.0, weight axis x2 down: in-plane/published 1.089 to 1.099, caps in-plane 0.15/0.22
+  9.863 GHz, 25 G, axial rate x0.0, weight fixed: in-plane/published 1.150 to 1.150, caps in-plane 0.16/0.22
+  9.863 GHz, 25 G, axial rate x0.5, weight fixed: in-plane/published 1.138 to 1.148, caps in-plane 0.15/0.22
+  9.863 GHz, 25 G, axial rate x1.0, weight fixed: in-plane/published 1.126 to 1.145, caps in-plane 0.15/0.22
+  9.863 GHz, 25 G, axial rate x1.0, weight axis x2 up: in-plane/published 1.126 to 1.159, caps in-plane 0.15/0.22
+  9.863 GHz, 25 G, axial rate x1.0, weight axis x2 down: in-plane/published 1.126 to 1.139, caps in-plane 0.15/0.21
+  9.863 GHz, 40 G, axial rate x0.0, weight fixed: in-plane/published 1.262 to 1.263, caps in-plane 0.16/0.22
+  9.863 GHz, 40 G, axial rate x0.5, weight fixed: in-plane/published 1.240 to 1.257, caps in-plane 0.15/0.22
+  9.863 GHz, 40 G, axial rate x1.0, weight fixed: in-plane/published 1.218 to 1.252, caps in-plane 0.15/0.21
+  9.863 GHz, 40 G, axial rate x1.0, weight axis x2 up: in-plane/published 1.218 to 1.295, caps in-plane 0.15/0.23
+  9.863 GHz, 40 G, axial rate x1.0, weight axis x2 down: in-plane/published 1.213 to 1.239, caps in-plane 0.15/0.20
+CuTPP perpendicular position, as published 0.13/0.42
+  angles near 45 deg x0.61, echo loss there x1: solved 9 of 9, pure anisotropy [  3.5   7.4  13.4  18.7  22.9  23.1  23.   27.9 544.5], caps fixed weights 0.11/0.37, in-plane 0.11/0.35
+  angles near 45 deg x0.61, echo loss there x4: solved 9 of 9, pure anisotropy [ 3.5  6.9 10.9 13.4 14.6 13.9 13.2 14.3 28.5], caps fixed weights 0.13/0.41, in-plane 0.12/0.39
+  angles near 45 deg x1.00, echo loss there x1: solved 9 of 9, pure anisotropy [ 3.1  6.3 10.7 14.4 17.1 17.3 17.2 20.2 93.6], caps fixed weights 0.12/0.38, in-plane 0.11/0.34
+  angles near 45 deg x1.00, echo loss there x4: solved 9 of 9, pure anisotropy [ 3.1  6.   9.3 11.4 12.5 12.1 11.6 12.6 24.2], caps fixed weights 0.12/0.40, in-plane 0.11/0.37
+  angles near 45 deg x1.65, echo loss there x1: solved 9 of 9, pure anisotropy [ 2.7  5.4  8.9 11.6 13.6 13.7 13.6 15.7 49.3], caps fixed weights 0.12/0.39, in-plane 0.10/0.34
+  angles near 45 deg x1.65, echo loss there x4: solved 9 of 9, pure anisotropy [ 2.7  5.2  8.1  9.9 10.9 10.7 10.4 11.2 20.9], caps fixed weights 0.12/0.39, in-plane 0.10/0.34
+  angles near 45 deg x2.72, echo loss there x1: solved 9 of 9, pure anisotropy [ 2.4  4.7  7.5  9.6 11.1 11.2 11.1 12.6 32.4], caps fixed weights 0.12/0.40, in-plane 0.10/0.34
+  angles near 45 deg x2.72, echo loss there x4: solved 9 of 9, pure anisotropy [ 2.4  4.6  7.1  8.7  9.7  9.5  9.3 10.1 18.4], caps fixed weights 0.11/0.37, in-plane 0.10/0.32

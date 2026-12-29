@@ -1,0 +1,60 @@
+check, VO(TPP)/TiO(TPP) 9.863 GHz (prototype: 3422 G sin2 0.96, 0.79 within 15 of the plane; 2980 G sin2 0.03; both at 15 G)
+3422 sin2 0.96 | angle from the axis 10/50/90 %: 73 80 88 | within 15 of plane 0.79 | within 30 of axis 0.00
+2980 sin2 0.03 | angle from the axis 10/50/90 %: 4 9 14 | within 15 of plane 0.00 | within 30 of axis 1.00
+1/e solver residual -2.2e-16
+
+CuOEP 9.7 GHz, linewidth 10 G; echo maxima (G, height): [(3350, 0.9), (3370, 1.0), (3390, 0.98), (3420, 0.83), (3440, 0.75), (3480, 0.84)]
+  2910 G (height 0.10): sin2 0.15 | angle from the axis 10/50/90 %: 13 23 30 | within 15 of plane 0.00 | within 30 of axis 0.90
+  3491 G (height 0.76): sin2 0.61 | angle from the axis 10/50/90 %: 25 56 76 | within 15 of plane 0.11 | within 30 of axis 0.14
+
+CuOEP 9.7 GHz, linewidth 25 G; echo maxima (G, height): [(3380, 1.0), (3480, 0.85)]
+  2910 G (height 0.11): sin2 0.15 | angle from the axis 10/50/90 %: 13 23 31 | within 15 of plane 0.00 | within 30 of axis 0.88
+  3491 G (height 0.82): sin2 0.62 | angle from the axis 10/50/90 %: 25 55 77 | within 15 of plane 0.12 | within 30 of axis 0.15
+
+CuTPP 9.7 GHz, linewidth 10 G; echo maxima (G, height): [(3360, 0.95), (3380, 1.0), (3400, 1.0), (3420, 0.89), (3450, 0.71), (3470, 0.63), (3520, 0.79), (3540, 0.6)]
+  2915 G (height 0.10): sin2 0.13 | angle from the axis 10/50/90 %: 10 21 29 | within 15 of plane 0.00 | within 30 of axis 0.94
+  3498 G (height 0.69): sin2 0.67 | angle from the axis 10/50/90 %: 23 62 80 | within 15 of plane 0.19 | within 30 of axis 0.17
+
+CuTPP 9.7 GHz, linewidth 25 G; echo maxima (G, height): [(3390, 1.0), (3510, 0.74)]
+  2915 G (height 0.10): sin2 0.13 | angle from the axis 10/50/90 %: 10 21 29 | within 15 of plane 0.00 | within 30 of axis 0.92
+  3498 G (height 0.72): sin2 0.66 | angle from the axis 10/50/90 %: 25 61 80 | within 15 of plane 0.19 | within 30 of axis 0.14
+
+CuPc 9.5 GHz, linewidth 10 G; echo maxima (G, height): [(3290, 0.97), (3310, 1.0), (3430, 0.52)]
+  3060 G (height 0.25): sin2 0.46 | angle from the axis 10/50/90 %: 21 38 62 | within 15 of plane 0.00 | within 30 of axis 0.32
+  3290 G (height 0.97): sin2 0.81 | angle from the axis 10/50/90 %: 40 76 88 | within 15 of plane 0.52 | within 30 of axis 0.03
+  3420 G (height 0.41): sin2 0.63 | angle from the axis 10/50/90 %: 28 57 70 | within 15 of plane 0.02 | within 30 of axis 0.11
+
+CuPc 9.5 GHz, linewidth 25 G; echo maxima (G, height): [(3300, 1.0), (3440, 0.48)]
+  3060 G (height 0.25): sin2 0.46 | angle from the axis 10/50/90 %: 21 39 62 | within 15 of plane 0.00 | within 30 of axis 0.31
+  3290 G (height 0.96): sin2 0.81 | angle from the axis 10/50/90 %: 39 77 88 | within 15 of plane 0.53 | within 30 of axis 0.04
+  3420 G (height 0.45): sin2 0.60 | angle from the axis 10/50/90 %: 25 55 70 | within 15 of plane 0.02 | within 30 of axis 0.14
+
+VOPc 9.7 GHz, linewidth 10 G; echo maxima (G, height): [(2940, 0.03), (3100, 0.08), (3270, 0.21), (3310, 0.24), (3360, 0.25), (3390, 0.0), (3430, 1.0), (3490, 0.17), (3550, 0.24), (3620, 0.19), (3700, 0.19)]
+  3130 G (height 0.08): sin2 0.48 | angle from the axis 10/50/90 %: 30 33 62 | within 15 of plane 0.00 | within 30 of axis 0.09
+  3370 G (height 0.11): sin2 0.99 | angle from the axis 10/50/90 %: 80 85 89 | within 15 of plane 0.99 | within 30 of axis 0.00
+  3439 G (height 0.19): sin2 0.58 | angle from the axis 10/50/90 %: 25 53 69 | within 15 of plane 0.02 | within 30 of axis 0.14
+
+VOPc 9.7 GHz, linewidth 25 G; echo maxima (G, height): [(2950, 0.07), (3270, 0.39), (3310, 0.4), (3360, 0.36), (3430, 1.0), (3490, 0.27), (3560, 0.41), (3630, 0.3), (3700, 0.36)]
+  3130 G (height 0.17): sin2 0.48 | angle from the axis 10/50/90 %: 27 36 63 | within 15 of plane 0.00 | within 30 of axis 0.21
+  3370 G (height 0.25): sin2 0.97 | angle from the axis 10/50/90 %: 74 82 88 | within 15 of plane 0.85 | within 30 of axis 0.00
+  3439 G (height 0.67): sin2 0.62 | angle from the axis 10/50/90 %: 24 56 79 | within 15 of plane 0.16 | within 30 of axis 0.15
+
+VOPyz 9.7 GHz, linewidth 10 G; echo maxima (G, height): [(2930, 0.03), (3100, 0.08), (3260, 0.21), (3310, 0.24), (3360, 0.3), (3390, 0.0), (3430, 1.0), (3490, 0.17), (3550, 0.25), (3620, 0.19), (3700, 0.21)]
+  2944 G (height 0.03): sin2 0.13 | angle from the axis 10/50/90 %: 19 21 24 | within 15 of plane 0.00 | within 30 of axis 1.00
+  3368 G (height 0.10): sin2 0.99 | angle from the axis 10/50/90 %: 80 85 89 | within 15 of plane 0.99 | within 30 of axis 0.00
+  3439 G (height 0.18): sin2 0.49 | angle from the axis 10/50/90 %: 18 47 66 | within 15 of plane 0.01 | within 30 of axis 0.24
+
+VOPyz 9.7 GHz, linewidth 25 G; echo maxima (G, height): [(2950, 0.07), (3270, 0.39), (3300, 0.41), (3360, 0.36), (3430, 1.0), (3490, 0.28), (3560, 0.42), (3630, 0.31), (3700, 0.36)]
+  2944 G (height 0.07): sin2 0.13 | angle from the axis 10/50/90 %: 15 21 26 | within 15 of plane 0.00 | within 30 of axis 0.99
+  3368 G (height 0.24): sin2 0.97 | angle from the axis 10/50/90 %: 74 82 88 | within 15 of plane 0.85 | within 30 of axis 0.00
+  3439 G (height 0.65): sin2 0.60 | angle from the axis 10/50/90 %: 23 54 78 | within 15 of plane 0.14 | within 30 of axis 0.17
+
+CrN(TPP) 9.863 GHz, linewidth 18 G; maximum at 3538.0
+  3538 G (F1, maximum): sin2 0.91 | angle from the axis 10/50/90 %: 63 74 86 | within 15 of plane 0.48 | within 30 of axis 0.00
+  3600 G (F2, axial turning point): sin2 0.09 | angle from the axis 10/50/90 %: 7 16 25 | within 15 of plane 0.00 | within 30 of axis 0.98
+  3610 G (F2, 10 G further out): sin2 0.05 | angle from the axis 10/50/90 %: 4 11 20 | within 15 of plane 0.00 | within 30 of axis 1.00
+
+CrN(TPP) 9.863 GHz, linewidth 25 G; maximum at 3540.0
+  3540 G (F1, maximum): sin2 0.88 | angle from the axis 10/50/90 %: 58 72 86 | within 15 of plane 0.41 | within 30 of axis 0.00
+  3600 G (F2, axial turning point): sin2 0.12 | angle from the axis 10/50/90 %: 8 19 30 | within 15 of plane 0.00 | within 30 of axis 0.89
+  3610 G (F2, 10 G further out): sin2 0.08 | angle from the axis 10/50/90 %: 6 15 25 | within 15 of plane 0.00 | within 30 of axis 0.97

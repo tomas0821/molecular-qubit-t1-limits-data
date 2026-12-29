@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "If you use these numbers or this code, please cite this deposit. The published T1 tables have their own sources, listed in series.csv."
+title: "Limits on low-energy phonons in the spin relaxation of molecular qubits: derived numbers and analysis code"
+type: dataset
+authors:
+  - family-names: Rojas
+    given-names: Tomas
+    affiliation: "CICIMA and Sede de Occidente, Universidad de Costa Rica"
+    orcid: "https://orcid.org/0000-0001-5745-4255"
+license:
+  - MIT
+  - CC-BY-4.0
+version: 1.0.0
+repository-code: "https://github.com/tomas0821/molecular-qubit-t1-limits-data"

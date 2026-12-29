@@ -1,0 +1,15 @@
+CrNTPP_Eaton2025_TiOTPP_0p05pct_F1 cap 0.223 variant soft 0.00 extraT 1 power -2 misses at 6.2: 0.004, threshold for 95 %: 3.43
+CuOEP_Kazm2024_par cap 0.696 variant soft 0.00 extraT 1 power -2 misses at 6.2: 0.031, threshold for 95 %: 5.38
+CuOEP_Kazm2024_perp cap 0.799 variant soft 0.05 extraT 1 power -3 misses at 6.2: 0.060, threshold for 95 %: 6.79
+CuPc_Follmer2020_X_0p1pct_306mT cap 0.582 variant soft 0.20 extraT 1 power -3 misses at 6.2: 0.017, threshold for 95 %: 3.99
+CuPc_Follmer2020_X_0p1pct_329mT cap 0.381 variant soft 0.20 extraT 1 power -3 misses at 6.2: 0.019, threshold for 95 %: 4.85
+CuTPP_Kazm2024_par cap 0.774 variant soft 0.00 extraT 1 power -2 misses at 6.2: 0.022, threshold for 95 %: 5.14
+CuTPP_Kazm2024_perp cap 0.440 variant soft 0.20 extraT 1 power -3 misses at 6.2: 0.013, threshold for 95 %: 3.73
+CuTiPP_Kazm2024_par cap 0.744 variant soft 0.00 extraT 1 power -2 misses at 6.2: 0.029, threshold for 95 %: 4.84
+CuTiPP_Kazm2024_perp cap 0.639 variant soft 0.15 extraT 1 power -3 misses at 6.2: 0.044, threshold for 95 %: 5.86
+Cubdt2_Fataftah2019 cap 0.805 variant soft 0.00 extraT 1 power -2 misses at 6.2: 0.016, threshold for 95 %: 4.43
+VOOEP_Eaton2025_ZnOEP_0p05pct_F1 cap 0.965 variant soft 0.15 extraT 1 power -2 misses at 6.2: 0.052, threshold for 95 %: 6.24
+VOOEP_Eaton2025_ZnOEP_0p05pct_F2 cap 0.573 variant soft 0.20 extraT 1 power -2 misses at 6.2: 0.033, threshold for 95 %: 5.57
+VOPyzPzDIPP_Lohaus2024_par cap 0.975 variant soft 0.00 extraT 1 power -2 misses at 6.2: 0.032, threshold for 95 %: 5.18
+VOTPP_Eaton2025_TiOTPP_0p05pct_F2 cap 0.419 variant soft 0.00 extraT 1 power -2 misses at 6.2: 0.022, threshold for 95 %: 5.37
+VOTPP_Eaton2025_ZnTPP_0p05pct_F2 cap 0.904 variant soft 0.20 extraT 1 power -3 misses at 6.2: 0.040, threshold for 95 %: 5.86

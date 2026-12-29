@@ -1,0 +1,16 @@
+from 40 K CrNTPP_Eaton2025_TiOTPP_0p05pct_F1 11 coldest 40.0 harmonic 0.155 0.202 0.262 | every allowance 0.223 0.284 0.563
+from 40 K CuPc_Follmer2020_X_0p1pct_329mT 7 coldest 40.0 harmonic 0.124 0.141 0.159 | every allowance 0.381 0.432 0.516
+from 40 K VOTPP_Eaton2025_TiOTPP_0p05pct_F2 12 coldest 40.3 harmonic 0.171 0.200 0.227 | every allowance 0.419 0.479 0.629
+from 40 K CuTPP_Kazm2024_perp 9 coldest 40.0 harmonic 0.130 0.153 0.177 | every allowance 0.440 0.514 0.598
+from 25 K CrNTPP_Eaton2025_TiOTPP_0p05pct_F1 12 coldest 30.0 harmonic 0.079 0.102 0.114 | every allowance 0.204 0.231 0.376
+from 25 K CuPc_Follmer2020_X_0p1pct_329mT 8 coldest 25.0 harmonic 0.087 0.100 0.106 | every allowance 0.385 0.426 0.506
+from 25 K VOTPP_Eaton2025_TiOTPP_0p05pct_F2 13 coldest 30.0 harmonic 0.075 0.091 0.099 | every allowance 0.286 0.337 0.407
+from 25 K CuTPP_Kazm2024_perp 10 coldest 30.0 harmonic 0.095 0.111 0.120 | every allowance 0.395 0.456 0.508
+from 20 K CrNTPP_Eaton2025_TiOTPP_0p05pct_F1 13 coldest 20.2 harmonic 0.066 0.077 0.081 | every allowance 0.196 0.218 0.372
+from 20 K CuPc_Follmer2020_X_0p1pct_329mT 8 coldest 25.0 harmonic 0.087 0.100 0.106 | every allowance 0.385 0.426 0.506
+from 20 K VOTPP_Eaton2025_TiOTPP_0p05pct_F2 14 coldest 20.0 harmonic 0.058 0.067 0.071 | every allowance 0.286 0.301 0.401
+from 20 K CuTPP_Kazm2024_perp 11 coldest 20.0 harmonic 0.095 0.107 0.120 | every allowance 0.354 0.392 0.487
+from 10 K CrNTPP_Eaton2025_TiOTPP_0p05pct_F1 14 coldest 10.3 harmonic 0.056 0.060 0.071 | every allowance 0.194 0.210 0.343
+from 10 K CuPc_Follmer2020_X_0p1pct_329mT 9 coldest 10.0 harmonic 0.085 0.095 0.103 | every allowance 0.379 0.420 0.499
+from 10 K VOTPP_Eaton2025_TiOTPP_0p05pct_F2 14 coldest 20.0 harmonic 0.058 0.067 0.071 | every allowance 0.286 0.301 0.401
+from 10 K CuTPP_Kazm2024_perp 12 coldest 10.0 harmonic 0.092 0.099 0.116 | every allowance 0.321 0.339 0.486

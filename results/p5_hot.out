@@ -1,0 +1,13 @@
+CrNTPP_Eaton2025_TiOTPP_0p05pct_F1 all points 11 rand 0.155 0.223 real 0.202 0.284 s10 0.262 0.563
+CrNTPP_Eaton2025_TiOTPP_0p05pct_F1 T<=200 points 10 rand 0.161 0.288 real 0.208 0.364 s10 0.262 0.662
+CrNTPP_Eaton2025_TiOTPP_0p05pct_F1 T<=161 points 9 rand 0.169 0.372 real 0.212 0.475 s10 0.262 0.744
+CuPc_Follmer2020_X_0p1pct_329mT all points 7 rand 0.124 0.381 real 0.141 0.432 s10 0.159 0.516
+CuPc_Follmer2020_X_0p1pct_329mT T<=161 points 6 rand 0.126 0.417 real 0.145 0.481 s10 0.159 0.524
+CuTPP_Kazm2024_perp all points 9 rand 0.130 0.440 real 0.153 0.514 s10 0.177 0.598
+VOTPP_Eaton2025_TiOTPP_0p05pct_F2 all points 12 rand 0.171 0.419 real 0.200 0.479 s10 0.227 0.629
+VOTPP_Eaton2025_TiOTPP_0p05pct_F2 T<=200 points 11 rand 0.171 0.493 real 0.200 0.563 s10 0.229 0.727
+VOTPP_Eaton2025_TiOTPP_0p05pct_F2 T<=161 points 10 rand 0.171 0.555 real 0.200 0.641 s10 0.229 0.766
+T1<0.76 us at [194. 231.] [0.494 0.358]
+VOTPP_Eaton2025_TiOTPP_0p05pct_F2 hot rates +10 % points 12 rand 0.171 0.460 real 0.200 0.526 s10 0.227 0.666
+VOTPP_Eaton2025_TiOTPP_0p05pct_F2 hot rates +20 % points 12 rand 0.169 0.493 real 0.200 0.561 s10 0.227 0.694
+VOTPP_Eaton2025_TiOTPP_0p05pct_F2 hot rates +30 % points 12 rand 0.169 0.516 real 0.198 0.590 s10 0.227 0.719

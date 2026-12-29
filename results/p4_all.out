@@ -1,0 +1,45 @@
+CuTPP 2915 G: sin2 0.13 | angle from the axis 10/50/90 %: 10 21 29 | within 15 of plane 0.00 | within 30 of axis 0.93 | published 0.35/1.00 (9 points)
+CuTPP 3498 G: sin2 0.67 | angle from the axis 10/50/90 %: 23 61 80 | within 15 of plane 0.18 | within 30 of axis 0.16 | published 0.13/0.42 (9 points)
+   fixed           solved 9 of 9 | near axis 0.32/0.98 | near plane or 2nd peak 0.12/0.38
+   axis x2 up      solved 8 of 9 | near axis 0.31/0.95 | near plane or 2nd peak 0.11/0.35
+   axis x2 down    solved 9 of 9 | near axis 0.33/1.00 | near plane or 2nd peak 0.13/0.41
+   45 deg x4 down  solved 9 of 9 | near axis 0.30/0.92 | near plane or 2nd peak 0.12/0.40
+   100 K, T1 in us predicted at (2800, 3015, 3260, 3387) G: [np.float64(3.67), np.float64(1.55), np.float64(0.77), np.float64(1.04)] measured pair 3.61 0.97
+CuTiPP 2925 G: sin2 0.12 | angle from the axis 10/50/90 %: 9 20 29 | within 15 of plane 0.00 | within 30 of axis 0.94 | published 0.53/1.00 (12 points)
+CuTiPP 3505 G: sin2 0.74 | angle from the axis 10/50/90 %: 34 66 81 | within 15 of plane 0.24 | within 30 of axis 0.08 | published 0.24/0.64 (12 points)
+   fixed           solved 12 of 12 | near axis 0.51/1.00 | near plane or 2nd peak 0.23/0.62
+   axis x2 up      solved 12 of 12 | near axis 0.51/1.00 | near plane or 2nd peak 0.22/0.61
+   axis x2 down    solved 12 of 12 | near axis 0.52/1.00 | near plane or 2nd peak 0.23/0.62
+   45 deg x4 down  solved 12 of 12 | near axis 0.50/1.00 | near plane or 2nd peak 0.23/0.62
+   100 K, T1 in us predicted at (2920, 3130, 3390, 3505) G: [np.float64(10.23), np.float64(5.39), np.float64(3.12), np.float64(3.26)] measured pair 9.97 3.24
+CuOEP 2910 G: sin2 0.15 | angle from the axis 10/50/90 %: 13 22 30 | within 15 of plane 0.00 | within 30 of axis 0.89 | published 0.40/0.91 (13 points)
+CuOEP 3491 G: sin2 0.61 | angle from the axis 10/50/90 %: 25 55 76 | within 15 of plane 0.11 | within 30 of axis 0.14 | published 0.31/0.80 (13 points)
+   fixed           solved 13 of 13 | near axis 0.40/0.92 | near plane or 2nd peak 0.31/0.79
+   axis x2 up      solved 13 of 13 | near axis 0.40/0.92 | near plane or 2nd peak 0.30/0.80
+   axis x2 down    solved 13 of 13 | near axis 0.40/0.91 | near plane or 2nd peak 0.31/0.79
+   45 deg x4 down  solved 13 of 13 | near axis 0.40/0.92 | near plane or 2nd peak 0.31/0.79
+   100 K, T1 in us predicted at (2800, 3015, 3260, 3387) G: [np.float64(6.55), np.float64(5.06), np.float64(3.85), np.float64(4.58)] measured pair 6.52 4.51
+CuPc 3060 G: sin2 0.46 | angle from the axis 10/50/90 %: 21 38 62 | within 15 of plane 0.00 | within 30 of axis 0.32 | published 0.18/0.56 (6 points)
+CuPc 3290 G: sin2 0.81 | angle from the axis 10/50/90 %: 39 77 88 | within 15 of plane 0.53 | within 30 of axis 0.03 | published 0.12/0.40 (6 points)
+   fixed           solved 6 of 6 | near axis 0.17/0.54 | near plane or 2nd peak 0.12/0.39
+   axis x2 up      solved 6 of 6 | near axis 0.16/0.52 | near plane or 2nd peak 0.12/0.38
+   axis x2 down    solved 6 of 6 | near axis 0.17/0.56 | near plane or 2nd peak 0.12/0.40
+   45 deg x4 down  solved 6 of 6 | near axis 0.17/0.54 | near plane or 2nd peak 0.13/0.41
+VOTPPt 2980 G: sin2 0.02 | angle from the axis 10/50/90 %: 3 7 12 | within 15 of plane 0.00 | within 30 of axis 1.00 | published 0.88/1.00 (10 points)
+VOTPPt 3423 G: sin2 0.97 | angle from the axis 10/50/90 %: 74 81 88 | within 15 of plane 0.87 | within 30 of axis 0.00 | published 0.17/0.54 (10 points)
+   fixed           solved 10 of 10 | near axis 0.79/1.00 | near plane or 2nd peak 0.17/0.54
+   axis x2 up      solved 10 of 10 | near axis 0.79/1.00 | near plane or 2nd peak 0.17/0.54
+   axis x2 down    solved 10 of 10 | near axis 0.80/1.00 | near plane or 2nd peak 0.17/0.54
+   45 deg x4 down  solved 10 of 10 | near axis 0.77/1.00 | near plane or 2nd peak 0.17/0.54
+VOTPPz 2976 G: sin2 0.02 | angle from the axis 10/50/90 %: 3 7 12 | within 15 of plane 0.00 | within 30 of axis 1.00 | published 0.71/1.00 (9 points)
+VOTPPz 3422 G: sin2 0.97 | angle from the axis 10/50/90 %: 74 81 88 | within 15 of plane 0.86 | within 30 of axis 0.00 | published 0.28/0.87 (9 points)
+   fixed           solved 9 of 9 | near axis 0.71/1.00 | near plane or 2nd peak 0.28/0.87
+   axis x2 up      solved 9 of 9 | near axis 0.71/1.00 | near plane or 2nd peak 0.28/0.87
+   axis x2 down    solved 9 of 9 | near axis 0.71/1.00 | near plane or 2nd peak 0.28/0.87
+   45 deg x4 down  solved 9 of 9 | near axis 0.70/1.00 | near plane or 2nd peak 0.28/0.87
+VOOEP 2982 G: sin2 0.02 | angle from the axis 10/50/90 %: 3 7 12 | within 15 of plane 0.00 | within 30 of axis 1.00 | published 0.37/0.96 (10 points)
+VOOEP 3427 G: sin2 0.97 | angle from the axis 10/50/90 %: 75 82 88 | within 15 of plane 0.91 | within 30 of axis 0.00 | published 0.20/0.57 (10 points)
+   fixed           solved 10 of 10 | near axis 0.37/0.96 | near plane or 2nd peak 0.20/0.57
+   axis x2 up      solved 10 of 10 | near axis 0.37/0.96 | near plane or 2nd peak 0.20/0.57
+   axis x2 down    solved 10 of 10 | near axis 0.37/0.96 | near plane or 2nd peak 0.20/0.57
+   45 deg x4 down  solved 10 of 10 | near axis 0.37/0.96 | near plane or 2nd peak 0.20/0.57

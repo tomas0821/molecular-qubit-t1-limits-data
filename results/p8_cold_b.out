@@ -1,0 +1,12 @@
+from 40 K VOTPP_Eaton2025_TiOTPP_0p05pct_F1 10 modes up to 2 meV, harmonic, random / worst: 0.750 0.959
+from 40 K VOTPP_Eaton2025_ZnTPP_0p05pct_F1 9 modes up to 2 meV, harmonic, random / worst: 0.594 0.735
+from 40 K: harmonic worst case below one half in 12 series; points 324
+from 25 K VOTPP_Eaton2025_TiOTPP_0p05pct_F1 11 modes up to 2 meV, harmonic, random / worst: 0.721 0.920
+from 25 K VOTPP_Eaton2025_ZnTPP_0p05pct_F1 10 modes up to 2 meV, harmonic, random / worst: 0.539 0.641
+from 25 K: harmonic worst case below one half in 14 series; points 352
+from 20 K VOTPP_Eaton2025_TiOTPP_0p05pct_F1 12 modes up to 2 meV, harmonic, random / worst: 0.721 0.920
+from 20 K VOTPP_Eaton2025_ZnTPP_0p05pct_F1 11 modes up to 2 meV, harmonic, random / worst: 0.307 0.381
+from 20 K: harmonic worst case below one half in 15 series; points 377
+from 10 K VOTPP_Eaton2025_TiOTPP_0p05pct_F1 12 modes up to 2 meV, harmonic, random / worst: 0.721 0.920
+from 10 K VOTPP_Eaton2025_ZnTPP_0p05pct_F1 11 modes up to 2 meV, harmonic, random / worst: 0.307 0.381
+from 10 K: harmonic worst case below one half in 15 series; points 407

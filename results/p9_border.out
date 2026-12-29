@@ -1,0 +1,4 @@
+CrNTPP_Eaton2025_TiOTPP_0p05pct_F1   realistic, every allowance, by border: 100: 0.284 150: 0.284 180: 0.319 200: 0.380 220: 0.284 260: 0.284 400: 0.284 3500: 0.284
+CuPc_Follmer2020_X_0p1pct_329mT      realistic, every allowance, by border: 100: 0.432 150: 0.432 180: 0.432 200: 0.432 220: 0.432 260: 0.444 400: 0.419 3500: 0.419
+VOTPP_Eaton2025_TiOTPP_0p05pct_F2    realistic, every allowance, by border: 100: 0.479 150: 0.479 180: 0.479 200: 0.479 220: 0.479 260: 0.479 400: 0.479 3500: 0.479
+CuTPP_Kazm2024_perp                  realistic, every allowance, by border: 100: 0.514 150: 0.514 180: 0.514 200: 0.516 220: 0.524 260: 0.512 400: 0.510 3500: 0.510

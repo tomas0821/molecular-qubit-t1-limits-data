@@ -1,0 +1,26 @@
+check against P5 (0.171 0.419): 0.171 0.419
+largest share; columns: random, realistic, worst case
+VOTPP_Yama2018_TiOTPP_2pct           modes <= 48.4,  60 K: harmonic 0.96 0.98 0.99 | all allowances 1.00 1.00 1.00
+VOTPP_Yama2018_TiOTPP_2pct           modes <= 48.4, 100 K: harmonic 0.57 0.64 0.70 | all allowances 1.00 1.00 1.00
+VOTPP_Yama2018_TiOTPP_2pct           modes <= 48.4, 150 K: harmonic 0.33 0.38 0.39 | all allowances 1.00 1.00 1.00
+VOTPP_Yama2018_TiOTPP_2pct           modes <= 48.4, 288 K: harmonic 0.20 0.25 0.24 | all allowances 1.00 1.00 1.00
+VOTPP_Yama2018_TiOTPP_2pct           modes <= 16.1,  60 K: harmonic 0.92 0.95 0.97 | all allowances 1.00 1.00 1.00
+VOTPP_Yama2018_TiOTPP_2pct           modes <= 16.1, 100 K: harmonic 0.46 0.52 0.56 | all allowances 1.00 1.00 1.00
+VOTPP_Yama2018_TiOTPP_2pct           modes <= 16.1, 150 K: harmonic 0.26 0.30 0.31 | all allowances 1.00 1.00 1.00
+VOTPP_Yama2018_TiOTPP_2pct           modes <= 16.1, 288 K: harmonic 0.16 0.20 0.20 | all allowances 1.00 1.00 1.00
+VOTPP_Eaton2025_TiOTPP_0p05pct_F2    modes <= 48.4,  60 K: harmonic 0.41 0.48 0.57 | all allowances 0.56 0.63 0.80
+VOTPP_Eaton2025_TiOTPP_0p05pct_F2    modes <= 48.4, 100 K: harmonic 0.17 0.20 0.23 | all allowances 0.42 0.48 0.63
+VOTPP_Eaton2025_TiOTPP_0p05pct_F2    modes <= 48.4, 150 K: harmonic 0.12 0.14 0.15 | all allowances 0.43 0.48 0.64
+VOTPP_Eaton2025_TiOTPP_0p05pct_F2    modes <= 48.4, 231 K: harmonic 0.10 0.11 0.13 | all allowances 0.51 0.56 0.73
+VOTPP_Eaton2025_TiOTPP_0p05pct_F2    modes <= 16.1,  60 K: harmonic 0.36 0.41 0.50 | all allowances 0.51 0.57 0.73
+VOTPP_Eaton2025_TiOTPP_0p05pct_F2    modes <= 16.1, 100 K: harmonic 0.14 0.16 0.18 | all allowances 0.35 0.40 0.53
+VOTPP_Eaton2025_TiOTPP_0p05pct_F2    modes <= 16.1, 150 K: harmonic 0.09 0.11 0.12 | all allowances 0.36 0.41 0.55
+VOTPP_Eaton2025_TiOTPP_0p05pct_F2    modes <= 16.1, 231 K: harmonic 0.08 0.09 0.10 | all allowances 0.47 0.50 0.67
+VOTPP_Eaton2025_TiOTPP_0p05pct_F1    modes <= 48.4,  60 K: harmonic 1.00 1.00 1.00 | all allowances 1.00 1.00 1.00
+VOTPP_Eaton2025_TiOTPP_0p05pct_F1    modes <= 48.4, 100 K: harmonic 0.88 0.97 1.00 | all allowances 1.00 1.00 1.00
+VOTPP_Eaton2025_TiOTPP_0p05pct_F1    modes <= 48.4, 150 K: harmonic 0.68 0.80 0.88 | all allowances 1.00 1.00 1.00
+VOTPP_Eaton2025_TiOTPP_0p05pct_F1    modes <= 48.4, 160 K: harmonic 0.64 0.77 0.82 | all allowances 1.00 1.00 1.00
+VOTPP_Eaton2025_TiOTPP_0p05pct_F1    modes <= 16.1,  60 K: harmonic 0.98 0.99 1.00 | all allowances 1.00 1.00 1.00
+VOTPP_Eaton2025_TiOTPP_0p05pct_F1    modes <= 16.1, 100 K: harmonic 0.75 0.85 0.96 | all allowances 1.00 1.00 1.00
+VOTPP_Eaton2025_TiOTPP_0p05pct_F1    modes <= 16.1, 150 K: harmonic 0.57 0.68 0.74 | all allowances 1.00 1.00 1.00
+VOTPP_Eaton2025_TiOTPP_0p05pct_F1    modes <= 16.1, 160 K: harmonic 0.55 0.66 0.69 | all allowances 1.00 1.00 1.00

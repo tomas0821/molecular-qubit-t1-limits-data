@@ -1,0 +1,8 @@
+CuTTDPz half-rate energy, harmonic, realistic errors: 52.7
+CrNTPP_Eaton2025_TiOTPP_0p05pct_F1 best harmonic fit: change of T1 per kelvin at 40 K 14.0 %
+CuPc_Follmer2020_X_0p1pct_329mT best harmonic fit: change of T1 per kelvin at 40 K 8.5 %
+VOTPP_Eaton2025_TiOTPP_0p05pct_F2 best harmonic fit: change of T1 per kelvin at 40 K 13.1 %
+CuTPP_Kazm2024_perp best harmonic fit: change of T1 per kelvin at 40 K 12.2 %
+powder line, integral time, data up to 160 K, modes up to 16.1: worst-case limit at the hottest point (140 K) 0.59; half excluded from None
+powder line, integral time, data up to 160 K, modes up to 48.4: worst-case limit at the hottest point (140 K) 0.75; half excluded from None
+data cut at 160 K: largest change of the harmonic limits, random 0.045 worst 0.063; verdicts changed 0

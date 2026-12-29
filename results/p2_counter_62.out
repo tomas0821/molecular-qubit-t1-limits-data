@@ -1,0 +1,11 @@
+noise-free data, 10 % errors, Ec = 48.4 cm-1, shares at 100 K
+C1 low 0.80 (30 cm-1) + high 0.20 (400): floor above Ec, low modes dominate rise of ln(R/f) 0.91 | floor 158 | cap 0.95 harmonic, 1.00 with extra T
+C1 low 0.60 (30 cm-1) + high 0.40 (250)                                  rise of ln(R/f) 0.77 | floor 106 | cap 0.85 harmonic, 1.00 with extra T
+C2 low 0.60 (45 cm-1, one more power of T) + high 0.40 (250)             rise of ln(R/f) 2.32 | floor 204 | cap 0.32 harmonic, 0.82 with extra T
+C2 low 0.90 (45 cm-1, one more power of T) + high 0.10 (400)             rise of ln(R/f) 2.18 | floor 241 | cap 0.47 harmonic, 1.00 with extra T
+C3 only low modes, width ~ n(n+1) (four-phonon)                          rise of ln(R/f) 4.14 | floor 419 | cap 0.16 harmonic, 0.43 with extra T
+C4 only low phonons, two-step climb to a real level at 90 cm-1           rise of ln(R/f) 1.36 | floor 119 | cap 0.46 harmonic, 0.63 with extra T
+C5 no phonon mode at all: barrier 200 cm-1, slow limit                   rise of ln(R/f) 2.41 | floor 171 | cap 0.03 harmonic, 0.03 with extra T
+C6 only low modes, two orientations 1:20, detected weight drifts 0.1 to 0.9 rise of ln(R/f) 2.57 | floor 570 | cap 0.98 harmonic, 1.00 with extra T
+C7 only low modes (45), 20 % softening in one step at 130 K (transition) rise of ln(R/f) 0.90 | floor 358 | cap 0.93 harmonic, 0.96 with extra T
+C8 two-level-matrix example: rates larger in every direction, yet 1/e time 4.22 -> 20.02 (longer), integral time 360.6 -> 41.9 (shorter, as proved)

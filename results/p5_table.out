@@ -1,0 +1,37 @@
+main rows 31
+cap100_random_harmonic below 0.5: 13; cap100_random_largest below 0.5: 4; cap100_random15_harmonic below 0.5: 13; cap100_random15_largest below 0.5: 2; cap100_realistic_harmonic below 0.5: 13; cap100_realistic_largest below 0.5: 3; cap100_syst5_harmonic below 0.5: 13; cap100_syst5_largest below 0.5: 2; cap100_syst10_harmonic below 0.5: 12; cap100_syst10_largest below 0.5: 0; cap60_random_harmonic below 0.5: 4; cap60_random_largest below 0.5: 1; cap60_syst10_harmonic below 0.5: 0; cap60_syst10_largest below 0.5: 0; cap150_random_harmonic below 0.5: 18; cap150_random_largest below 0.5: 3; cap150_syst10_harmonic below 0.5: 17; cap150_syst10_largest below 0.5: 0; bestpossible100_harmonic below 0.5: 14; bestpossible100_largest below 0.5: 4; cap100_Tmin50_harmonic below 0.5: 11; cap100_Tmin50_largest below 0.5: 1; cap100_Tmin60_harmonic below 0.5: 5; cap100_Tmin60_largest below 0.5: 0; cap100_Tmin80_harmonic below 0.5: 0; cap100_Tmin80_largest below 0.5: 0; 
+floor_random above 48.4: 29 median 166.0; floor_random15 above 48.4: 28 median 146.0; floor_soft_m3 above 48.4: 23 median 113.0; floor_soft_m2 above 48.4: 25 median 119.0; floor_syst10 above 48.4: 27 median 127.0; floor_extraT above 48.4: 11 median 0.0; floor_soft_syst above 48.4: 20 median 86.0; floor_all above 48.4: 4 median 0.0; 
+largest real minus best possible, harmonic and largest: 0.07 0.08
+| CuPc_Follmer2020_X_0p1pct_329mT | 0.12 | 0.16 | 0.38 | 0.43 | 0.52 | 0.39 | 199 | 159 | 93 | 2.00 | 1.55 |
+| CuTPP_Kazm2024_perp | 0.13 | 0.18 | 0.44 | 0.51 | 0.60 | 0.46 | 176 | 146 | 78 | 1.85 | 1.33 |
+| CuPc_Follmer2020_X_0p1pct_306mT | 0.18 | 0.22 | 0.58 | 0.66 | 0.72 | 0.59 | 166 | 137 | 70 | 1.68 | 1.23 |
+| VOTPP_Eaton2025_TiOTPP_0p05pct_F2 | 0.17 | 0.23 | 0.42 | 0.48 | 0.63 | 0.41 | 170 | 130 | 48 | 1.49 | 1.00 |
+| VOOEP_Eaton2025_ZnOEP_0p05pct_F2 | 0.20 | 0.25 | 0.57 | 0.64 | 0.79 | 0.61 | 210 | 149 | 56 | 1.54 | 1.06 |
+| CrNTPP_Eaton2025_TiOTPP_0p05pct_F1 | 0.15 | 0.26 | 0.22 | 0.28 | 0.56 | 0.26 | 138 | 109 | 26 | 1.33 | 0.82 |
+| CuTiPP_Kazm2024_perp | 0.24 | 0.30 | 0.64 | 0.72 | 0.91 | 0.62 | 202 | 146 | 41 | 1.46 | 0.95 |
+| VOTPP_Eaton2025_ZnTPP_0p05pct_F2 | 0.28 | 0.35 | 0.90 | 1.00 | 1.00 | 0.88 | 191 | 129 | 0 | 1.26 | 0.79 |
+| CuOEP_Kazm2024_perp | 0.31 | 0.39 | 0.80 | 0.89 | 1.00 | 0.72 | 191 | 120 | 0 | 1.11 | 0.63 |
+| VOOEP_Eaton2025_ZnOEP_0p05pct_F1 | 0.37 | 0.44 | 0.96 | 1.00 | 1.00 | 0.92 | 184 | 112 | 0 | 1.07 | 0.54 |
+| CuTPP_Kazm2024_par | 0.34 | 0.45 | 0.77 | 0.84 | 1.00 | 0.80 | 137 | 93 | 0 | 0.94 | 0.45 |
+| CuTTDPz_Santanni2021_stretched | 0.42 | 0.45 | 1.00 | 1.00 | 1.00 | 1.00 | 154 | 106 | 0 | 1.47 | 0.65 |
+| CuOEP_Kazm2024_par | 0.41 | 0.51 | 0.70 | 0.76 | 1.00 | 0.66 | 172 | 97 | 0 | 0.88 | 0.38 |
+| CuN2E2_Amdur2022_3_solid | 0.50 | 0.59 | 1.00 | 1.00 | 1.00 | 1.00 | 216 | 111 | 0 | 0.95 | 0.38 |
+| CuTiPP_Kazm2024_par | 0.53 | 0.67 | 0.74 | 0.82 | 1.00 | 0.71 | 168 | 81 | 0 | 0.74 | 0.21 |
+| VOPc_Lohaus2024_perp | 0.52 | 0.68 | 1.00 | 1.00 | 1.00 | 1.00 | 185 | 86 | 0 | 0.78 | 0.26 |
+| VOTPP_Yama2018_TiOTPP_2pct | 0.57 | 0.70 | 1.00 | 1.00 | 1.00 | 1.00 | 190 | 96 | 0 | 0.87 | 0.34 |
+| CuMesN6_Espinosa2025 | 0.57 | 0.71 | 1.00 | 1.00 | 1.00 | 0.98 | 211 | 94 | 0 | 0.83 | 0.27 |
+| Cuacac2_Kazm2024CS_OP3 | 0.58 | 0.73 | 1.00 | 1.00 | 1.00 | 1.00 | 99 | 53 | 0 | 0.50 | 0.04 |
+| Cubdt2_Fataftah2019 | 0.62 | 0.75 | 0.81 | 0.88 | 1.00 | 0.82 | 182 | 86 | 0 | 0.80 | 0.20 |
+| VOPc_Lohaus2024_par | 0.66 | 0.86 | 1.00 | 1.00 | 1.00 | 1.00 | 120 | 50 | 0 | 0.51 | 0.01 |
+| VOTPP_Eaton2025_ZnTPP_0p05pct_F1 | 0.70 | 0.88 | 1.00 | 1.00 | 1.00 | 1.00 | 114 | 34 | 0 | 0.44 | 0.00 |
+| Cumnt2_JACS2026_SR_3468G | 0.80 | 0.96 | 1.00 | 1.00 | 1.00 | 1.00 | 152 | 0 | 0 | 0.43 | 0.00 |
+| CuN2E2_Amdur2022_2_solid | 0.81 | 0.98 | 1.00 | 1.00 | 1.00 | 1.00 | 91 | 0 | 0 | 0.28 | 0.00 |
+| CuOpenMesN6_Espinosa2025 | 0.88 | 0.99 | 1.00 | 1.00 | 1.00 | 1.00 | 145 | 33 | 0 | 0.56 | 0.00 |
+| VOPyzPzDIPP_Lohaus2024_par | 0.97 | 1.00 | 0.97 | 1.00 | 1.00 | 0.98 | 0 | 0 | 0 | 0.00 | 0.00 |
+| CrNTPP_Eaton2025_TiOTPP_0p05pct_F2 | 1.00 | 1.00 | 1.00 | 1.00 | 1.00 | 1.00 | 58 | 0 | 0 | 0.05 | 0.00 |
+| CuPc_Santanni2021_stretched | 0.94 | 1.00 | 1.00 | 1.00 | 1.00 | 1.00 | 96 | 0 | 0 | 0.30 | 0.00 |
+| Cuacac2_Kazm2024CS_OP1 | 0.98 | 1.00 | 1.00 | 1.00 | 1.00 | 1.00 | 32 | 0 | 0 | 0.00 | 0.00 |
+| Cubds2_Fataftah2019 | 1.00 | 1.00 | 1.00 | 1.00 | 1.00 | 1.00 | 87 | 0 | 0 | 0.16 | 0.00 |
+| Cudtsq2_JACS2026_IR_3490G | 0.94 | 1.00 | 1.00 | 1.00 | 1.00 | 1.00 | 112 | 0 | 0 | 0.28 | 0.00 |
+| VOPyzPzDIPP_Lohaus2024_perp | 1.00 | 1.00 | 1.00 | 1.00 | 1.00 | 1.00 | 174 | 0 | 0 | 0.28 | 0.00 |
+| VOTPP_Eaton2025_TiOTPP_0p05pct_F1 | 0.88 | 1.00 | 1.00 | 1.00 | 1.00 | 1.00 | 94 | 0 | 0 | 0.28 | 0.00 |

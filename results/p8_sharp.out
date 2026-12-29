@@ -1,0 +1,72 @@
+CrNTPP_Eaton2025_TiOTPP_0p05pct_F1 constant + linewidth proportional to T that reaches the detuning at 60 K: 0.210 / 0.266
+CrNTPP_Eaton2025_TiOTPP_0p05pct_F1 constant + linewidth proportional to T that reaches the detuning at 100 K: 0.340 / 0.432
+CrNTPP_Eaton2025_TiOTPP_0p05pct_F1 constant + linewidth proportional to T that reaches the detuning at 150 K: 0.391 / 0.502
+CrNTPP_Eaton2025_TiOTPP_0p05pct_F1 constant + linewidth proportional to T that reaches the detuning at 175 K: 0.395 / 0.508
+CrNTPP_Eaton2025_TiOTPP_0p05pct_F1 constant + linewidth proportional to T that reaches the detuning at 200 K: 0.393 / 0.508
+CrNTPP_Eaton2025_TiOTPP_0p05pct_F1 constant + linewidth proportional to T that reaches the detuning at 225 K: 0.385 / 0.502
+CrNTPP_Eaton2025_TiOTPP_0p05pct_F1 constant + linewidth proportional to T that reaches the detuning at 300 K: 0.340 / 0.452
+CrNTPP_Eaton2025_TiOTPP_0p05pct_F1 constant + T up to 65 K, then flat: 0.381 / 0.473
+CrNTPP_Eaton2025_TiOTPP_0p05pct_F1 constant + T up to 80 K, then flat: 0.500 / 0.623
+CrNTPP_Eaton2025_TiOTPP_0p05pct_F1 constant + T up to 100 K, then flat: 0.555 / 0.699
+CrNTPP_Eaton2025_TiOTPP_0p05pct_F1 constant + T up to 120 K, then flat: 0.487 / 0.628
+CrNTPP_Eaton2025_TiOTPP_0p05pct_F1 constant + T up to 145 K, then flat: 0.378 / 0.502
+CrNTPP_Eaton2025_TiOTPP_0p05pct_F1 constant + T up to 160 K, then flat: 0.323 / 0.426
+CrNTPP_Eaton2025_TiOTPP_0p05pct_F1 constant + T up to 200 K, then flat: 0.243 / 0.309
+CrNTPP_Eaton2025_TiOTPP_0p05pct_F1 constant + T/(1+(T/T0)^1)^(1/1), largest over T0 of 80-160 K: 0.301 / 0.399
+CrNTPP_Eaton2025_TiOTPP_0p05pct_F1 constant + T/(1+(T/T0)^2)^(1/2), largest over T0 of 80-160 K: 0.358 / 0.463
+CrNTPP_Eaton2025_TiOTPP_0p05pct_F1 constant + T/(1+(T/T0)^4)^(1/4), largest over T0 of 80-160 K: 0.434 / 0.561
+CrNTPP_Eaton2025_TiOTPP_0p05pct_F1 constant + T/(1+(T/T0)^8)^(1/8), largest over T0 of 80-160 K: 0.506 / 0.641
+VOTPP_Eaton2025_TiOTPP_0p05pct_F2 constant + linewidth proportional to T that reaches the detuning at 60 K: 0.210 / 0.245
+VOTPP_Eaton2025_TiOTPP_0p05pct_F2 constant + linewidth proportional to T that reaches the detuning at 100 K: 0.335 / 0.385
+VOTPP_Eaton2025_TiOTPP_0p05pct_F2 constant + linewidth proportional to T that reaches the detuning at 150 K: 0.428 / 0.493
+VOTPP_Eaton2025_TiOTPP_0p05pct_F2 constant + linewidth proportional to T that reaches the detuning at 175 K: 0.452 / 0.518
+VOTPP_Eaton2025_TiOTPP_0p05pct_F2 constant + linewidth proportional to T that reaches the detuning at 200 K: 0.460 / 0.528
+VOTPP_Eaton2025_TiOTPP_0p05pct_F2 constant + linewidth proportional to T that reaches the detuning at 225 K: 0.460 / 0.528
+VOTPP_Eaton2025_TiOTPP_0p05pct_F2 constant + linewidth proportional to T that reaches the detuning at 300 K: 0.454 / 0.522
+VOTPP_Eaton2025_TiOTPP_0p05pct_F2 constant + T up to 65 K, then flat: 0.381 / 0.430
+VOTPP_Eaton2025_TiOTPP_0p05pct_F2 constant + T up to 80 K, then flat: 0.477 / 0.543
+VOTPP_Eaton2025_TiOTPP_0p05pct_F2 constant + T up to 100 K, then flat: 0.553 / 0.633
+VOTPP_Eaton2025_TiOTPP_0p05pct_F2 constant + T up to 120 K, then flat: 0.543 / 0.625
+VOTPP_Eaton2025_TiOTPP_0p05pct_F2 constant + T up to 145 K, then flat: 0.527 / 0.610
+VOTPP_Eaton2025_TiOTPP_0p05pct_F2 constant + T up to 160 K, then flat: 0.504 / 0.583
+VOTPP_Eaton2025_TiOTPP_0p05pct_F2 constant + T up to 200 K, then flat: 0.454 / 0.521
+VOTPP_Eaton2025_TiOTPP_0p05pct_F2 constant + T/(1+(T/T0)^1)^(1/1), largest over T0 of 80-160 K: 0.381 / 0.438
+VOTPP_Eaton2025_TiOTPP_0p05pct_F2 constant + T/(1+(T/T0)^2)^(1/2), largest over T0 of 80-160 K: 0.438 / 0.502
+VOTPP_Eaton2025_TiOTPP_0p05pct_F2 constant + T/(1+(T/T0)^4)^(1/4), largest over T0 of 80-160 K: 0.491 / 0.563
+VOTPP_Eaton2025_TiOTPP_0p05pct_F2 constant + T/(1+(T/T0)^8)^(1/8), largest over T0 of 80-160 K: 0.536 / 0.616
+CuPc_Follmer2020_X_0p1pct_329mT constant + linewidth proportional to T that reaches the detuning at 60 K: 0.153 / 0.175
+CuPc_Follmer2020_X_0p1pct_329mT constant + linewidth proportional to T that reaches the detuning at 100 K: 0.235 / 0.266
+CuPc_Follmer2020_X_0p1pct_329mT constant + linewidth proportional to T that reaches the detuning at 150 K: 0.303 / 0.342
+CuPc_Follmer2020_X_0p1pct_329mT constant + linewidth proportional to T that reaches the detuning at 175 K: 0.323 / 0.368
+CuPc_Follmer2020_X_0p1pct_329mT constant + linewidth proportional to T that reaches the detuning at 200 K: 0.339 / 0.383
+CuPc_Follmer2020_X_0p1pct_329mT constant + linewidth proportional to T that reaches the detuning at 225 K: 0.348 / 0.397
+CuPc_Follmer2020_X_0p1pct_329mT constant + linewidth proportional to T that reaches the detuning at 300 K: 0.366 / 0.417
+CuPc_Follmer2020_X_0p1pct_329mT constant + T up to 65 K, then flat: 0.268 / 0.301
+CuPc_Follmer2020_X_0p1pct_329mT constant + T up to 80 K, then flat: 0.337 / 0.381
+CuPc_Follmer2020_X_0p1pct_329mT constant + T up to 100 K, then flat: 0.411 / 0.467
+CuPc_Follmer2020_X_0p1pct_329mT constant + T up to 120 K, then flat: 0.413 / 0.467
+CuPc_Follmer2020_X_0p1pct_329mT constant + T up to 145 K, then flat: 0.407 / 0.463
+CuPc_Follmer2020_X_0p1pct_329mT constant + T up to 160 K, then flat: 0.399 / 0.454
+CuPc_Follmer2020_X_0p1pct_329mT constant + T up to 200 K, then flat: 0.381 / 0.432
+CuPc_Follmer2020_X_0p1pct_329mT constant + T/(1+(T/T0)^1)^(1/1), largest over T0 of 80-160 K: 0.305 / 0.348
+CuPc_Follmer2020_X_0p1pct_329mT constant + T/(1+(T/T0)^2)^(1/2), largest over T0 of 80-160 K: 0.350 / 0.399
+CuPc_Follmer2020_X_0p1pct_329mT constant + T/(1+(T/T0)^4)^(1/4), largest over T0 of 80-160 K: 0.389 / 0.442
+CuPc_Follmer2020_X_0p1pct_329mT constant + T/(1+(T/T0)^8)^(1/8), largest over T0 of 80-160 K: 0.401 / 0.456
+CuTPP_Kazm2024_perp constant + linewidth proportional to T that reaches the detuning at 60 K: 0.161 / 0.190
+CuTPP_Kazm2024_perp constant + linewidth proportional to T that reaches the detuning at 100 K: 0.259 / 0.303
+CuTPP_Kazm2024_perp constant + linewidth proportional to T that reaches the detuning at 150 K: 0.335 / 0.393
+CuTPP_Kazm2024_perp constant + linewidth proportional to T that reaches the detuning at 175 K: 0.358 / 0.419
+CuTPP_Kazm2024_perp constant + linewidth proportional to T that reaches the detuning at 200 K: 0.374 / 0.438
+CuTPP_Kazm2024_perp constant + linewidth proportional to T that reaches the detuning at 225 K: 0.385 / 0.454
+CuTPP_Kazm2024_perp constant + linewidth proportional to T that reaches the detuning at 300 K: 0.409 / 0.477
+CuTPP_Kazm2024_perp constant + T up to 65 K, then flat: 0.309 / 0.368
+CuTPP_Kazm2024_perp constant + T up to 80 K, then flat: 0.389 / 0.464
+CuTPP_Kazm2024_perp constant + T up to 100 K, then flat: 0.448 / 0.524
+CuTPP_Kazm2024_perp constant + T up to 120 K, then flat: 0.440 / 0.514
+CuTPP_Kazm2024_perp constant + T up to 145 K, then flat: 0.440 / 0.514
+CuTPP_Kazm2024_perp constant + T up to 160 K, then flat: 0.440 / 0.514
+CuTPP_Kazm2024_perp constant + T up to 200 K, then flat: 0.440 / 0.514
+CuTPP_Kazm2024_perp constant + T/(1+(T/T0)^1)^(1/1), largest over T0 of 80-160 K: 0.339 / 0.395
+CuTPP_Kazm2024_perp constant + T/(1+(T/T0)^2)^(1/2), largest over T0 of 80-160 K: 0.391 / 0.458
+CuTPP_Kazm2024_perp constant + T/(1+(T/T0)^4)^(1/4), largest over T0 of 80-160 K: 0.430 / 0.504
+CuTPP_Kazm2024_perp constant + T/(1+(T/T0)^8)^(1/8), largest over T0 of 80-160 K: 0.440 / 0.514

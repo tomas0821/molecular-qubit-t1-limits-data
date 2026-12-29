@@ -1,0 +1,16 @@
+VOTPP_Eaton2025_TiOTPP_0p05pct_F2    paper 0.227  over fixed shifts 0.233  chi2min 1.32  shifts +1 +0 -1 -1 -1 -1 -1 -1 -1 -1 -1 +1
+VOTPP_Eaton2025_ZnTPP_0p05pct_F2     paper 0.346  over fixed shifts 0.352  chi2min 0.48  shifts +1 -1 -1 -1 -1 -1 -1 -1 +1
+VOOEP_Eaton2025_ZnOEP_0p05pct_F1     paper 0.438  over fixed shifts 0.472  chi2min 3.30  shifts +1 +1 -1 -1 -1 -1 -1 -1 +1 +1
+VOOEP_Eaton2025_ZnOEP_0p05pct_F2     paper 0.253  over fixed shifts 0.260  chi2min 2.09  shifts +1 -1 -1 -1 -1 -1 -1 -1 -1 +1
+CrNTPP_Eaton2025_TiOTPP_0p05pct_F1   paper 0.262  over fixed shifts 0.266  chi2min 1.46  shifts +1 +0 -1 -1 -1 -1 -1 +1 +1 +1 +1
+CuOEP_Kazm2024_perp                  paper 0.393  over fixed shifts 0.403  chi2min 0.01  shifts +1 +1 -1 -1 -1 -1 -1 -1 -1 -1 -1 +1 +1
+CuOEP_Kazm2024_par                   paper 0.514  over fixed shifts 0.523  chi2min 0.18  shifts +1 +1 -1 -1 -1 -1 -1 -1 -1 -1 -1 +1 +1 +1
+CuTPP_Kazm2024_perp                  paper 0.177  over fixed shifts 0.180  chi2min 0.28  shifts +1 +0 -1 -1 -1 -1 -1 -1 -1
+CuTPP_Kazm2024_par                   paper 0.446  over fixed shifts 0.461  chi2min 0.68  shifts +1 +1 -1 -1 -1 -1 -1 -1 -1 +0 +1
+CuTiPP_Kazm2024_perp                 paper 0.298  over fixed shifts 0.304  chi2min 0.08  shifts +1 +1 -1 -1 -1 -1 -1 -1 -1 -1 +1 +1
+CuTiPP_Kazm2024_par                  paper 0.666  over fixed shifts 0.681  chi2min 0.78  shifts +1 +1 +1 -1 -1 -1 -1 -1 -1 -1 -1 +0 +1 +1
+VOPc_Lohaus2024_perp                 paper 0.678  over fixed shifts 0.686  chi2min 0.05  shifts +1 +1 -1 -1 -1 -1 +1 +1
+CuPc_Follmer2020_X_0p1pct_306mT      paper 0.218  over fixed shifts 0.229  chi2min 1.49  shifts +1 -1 -1 -1 -1 -1
+CuPc_Follmer2020_X_0p1pct_329mT      paper 0.159  over fixed shifts 0.163  chi2min 1.73  shifts +1 -1 -1 -1 -1 -1 +1
+CuTTDPz_Santanni2021_stretched       paper 0.450  over fixed shifts 0.547  chi2min 12.36  shifts +1 +1 -1 -1 -1 -1 -1 +1
+CuN2E2_Amdur2022_3_solid             paper 0.592  over fixed shifts 0.658  chi2min 4.14  shifts +1 +1 +1 -1 -1 -1 -1 -1 -1 -1 +1 +1 +1 +1 -1

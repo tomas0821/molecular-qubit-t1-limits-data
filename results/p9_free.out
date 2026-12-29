@@ -1,0 +1,12 @@
+VOTPP_Eaton2025_TiOTPP_0p05pct_F2    paper: worst 0.227, every allowance realistic 0.479 | free rest: harmonic random 0.248 worst 0.308, every allowance random 0.642 realistic 0.690
+VOTPP_Eaton2025_ZnTPP_0p05pct_F2     paper: worst 0.346, every allowance realistic 1.000 | free rest: harmonic random 0.426 worst 0.520, every allowance random 0.974 realistic 1.000
+VOOEP_Eaton2025_ZnOEP_0p05pct_F1     paper: worst 0.438, every allowance realistic 1.000 | free rest: harmonic random 0.485 worst 0.590, every allowance random 0.977 realistic 1.000
+VOOEP_Eaton2025_ZnOEP_0p05pct_F2     paper: worst 0.253, every allowance realistic 0.641 | free rest: harmonic random 0.341 worst 0.419, every allowance random 0.811 realistic 0.858
+CrNTPP_Eaton2025_TiOTPP_0p05pct_F1   paper: worst 0.262, every allowance realistic 0.284 | free rest: harmonic random 0.294 worst 0.366, every allowance random 0.687 realistic 0.711
+CuOEP_Kazm2024_perp                  paper: worst 0.393, every allowance realistic 0.885 | free rest: harmonic random 0.369 worst 0.457, every allowance random 0.921 realistic 0.978
+CuTPP_Kazm2024_perp                  paper: worst 0.177, every allowance realistic 0.514 | free rest: harmonic random 0.203 worst 0.253, every allowance random 0.610 realistic 0.701
+CuTPP_Kazm2024_par                   paper: worst 0.446, every allowance realistic 0.840 | free rest: harmonic random 0.414 worst 0.513, every allowance random 0.919 realistic 0.958
+CuTiPP_Kazm2024_perp                 paper: worst 0.298, every allowance realistic 0.723 | free rest: harmonic random 0.279 worst 0.347, every allowance random 0.807 realistic 0.869
+CuPc_Follmer2020_X_0p1pct_306mT      paper: worst 0.218, every allowance realistic 0.664 | free rest: harmonic random 0.208 worst 0.264, every allowance random 0.637 realistic 0.732
+CuPc_Follmer2020_X_0p1pct_329mT      paper: worst 0.159, every allowance realistic 0.432 | free rest: harmonic random 0.151 worst 0.188, every allowance random 0.464 realistic 0.516
+CuTTDPz_Santanni2021_stretched       paper: worst 0.450, every allowance realistic 1.000 | free rest: harmonic random 0.568 worst 0.684, every allowance random 0.869 realistic 0.891

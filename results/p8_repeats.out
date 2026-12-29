@@ -1,0 +1,34 @@
+VOTPP_Eaton2025_TiOTPP_0p05pct_F4 12 harmonic random / worst 0.169 0.225
+VOTPP_Eaton2025_TiOTPP_0p05pct_F5 10 harmonic random / worst 0.928 1.000
+VOTPP_Eaton2025_ZnTPP_0p05pct_F4 9 harmonic random / worst 0.298 0.378
+VOTPP_Eaton2025_ZnTPP_0p05pct_F5 9 harmonic random / worst 0.824 0.970
+VOOEP_Eaton2025_ZnOEP_0p05pct_F4 10 harmonic random / worst 0.268 0.333
+VOOEP_Eaton2025_ZnOEP_0p05pct_F5 10 harmonic random / worst 0.380 0.442
+VOPc_Follmer2020_X_0p1pct_303mT 8 harmonic random / worst 0.580 0.690
+VOPc_Follmer2020_X_0p1pct_329mT 8 harmonic random / worst 0.420 0.518
+VOPc_Follmer2020_X_0p1pct_335p6mT 8 harmonic random / worst 0.422 0.522
+VOPc_Follmer2020_X_0p1pct_386mT 8 harmonic random / worst 0.522 0.655
+VOPc_Follmer2020_X_1pct_303mT 8 harmonic random / worst 0.877 0.971
+VOPc_Follmer2020_X_1pct_329mT 8 harmonic random / worst 0.616 0.754
+VOPc_Follmer2020_X_1pct_335p6mT 8 harmonic random / worst 0.742 0.873
+VOPc_Follmer2020_X_1pct_386mT 8 harmonic random / worst 0.910 0.994
+VOPc_Follmer2020_Q_0p1pct_1197p5mT 8 harmonic random / worst 0.953 1.000
+VOPc_Follmer2020_Q_0p1pct_1214mT 8 harmonic random / worst 0.719 0.900
+CuPc_Follmer2020_X_0p1pct_342mT 7 harmonic 0.132 0.149 0.167 | every allowance 0.419 0.471 0.547
+CuPc_Follmer2020_X_1pct_306mT 6 harmonic 0.210 0.243 0.264 | every allowance 0.668 0.750 0.861
+CuPc_Follmer2020_X_1pct_329mT 7 harmonic 0.167 0.190 0.214 | every allowance 0.516 0.580 0.701
+CuPc_Follmer2020_X_1pct_342mT 7 harmonic 0.136 0.157 0.177 | every allowance 0.444 0.508 0.592
+CuPc_Follmer2020_Q_0p1pct_1120mT too short 4 110.0
+CuPc_Follmer2020_Q_0p1pct_1188mT 5 harmonic 0.108 0.122 0.136 | every allowance 0.344 0.393 0.438
+CuPc_Follmer2020_Q_0p1pct_1190mT 5 harmonic 0.095 0.110 0.132 | every allowance 0.290 0.339 0.419
+CuPc_Follmer2020_Q_1pct_1120mT 5 harmonic 0.182 0.210 0.220 | every allowance 0.571 0.641 0.705
+CuPc_Follmer2020_Q_1pct_1188mT 6 harmonic 0.106 0.126 0.143 | every allowance 0.247 0.296 0.348
+CuPc_Follmer2020_Q_1pct_1190mT 5 harmonic 0.132 0.151 0.161 | every allowance 0.422 0.479 0.516
+Cudtsq2_JACS2026_IR_3040G 8 harmonic random / worst 0.982 1.000
+Cudtsq2_JACS2026_IR_3440G 9 harmonic random / worst 0.945 1.000
+Cudtsq2_JACS2026_IR_3530G 9 harmonic random / worst 0.975 1.000
+Cumnt2_JACS2026_IR_3422G 10 harmonic random / worst 0.820 0.967
+Cumnt2_JACS2026_IR_3468G 10 harmonic random / worst 0.805 0.961
+Cumnt2_JACS2026_IR_3548G 10 harmonic random / worst 0.887 0.992
+Cumnt2_JACS2026_SR_3422G 10 harmonic random / worst 0.809 0.967
+Cumnt2_JACS2026_SR_3548G 10 harmonic random / worst 0.889 0.990
