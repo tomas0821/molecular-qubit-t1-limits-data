@@ -2,6 +2,8 @@
 
 Derived numbers and analysis code for the manuscript *How much of the spin relaxation of molecular qubits can low-energy phonons carry? Limits from the temperature dependence of T1* by Tomas Rojas (in preparation).
 
+Archived at Zenodo: [10.5281/zenodo.25768085](https://doi.org/10.5281/zenodo.25768085) (all versions); version 1.0.0: [10.5281/zenodo.25768086](https://doi.org/10.5281/zenodo.25768086).
+
 The temperature dependence of the spin-lattice relaxation time T1 limits how much of the relaxation phonons below a chosen energy can carry, for any non-negative couplings and any phonon spectrum. The limits are computed for 31 published series of T1(T) of 19 molecules with spin 1/2. No new measurements were made.
 
 ## Files
